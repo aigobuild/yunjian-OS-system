@@ -1,0 +1,483 @@
+<html lang="en" data-page-node-id="EDQRgT7LKIIqHSUJWG2sdy"><head data-page-node-id="NsBXkvHxDbJ79xx5Bm826v">
+    <meta charset="UTF-8" data-page-node-id="YUwB6jO7vzjvU5bVyguOwp">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" data-page-node-id="WzhioDd4995Xg27lRTml36">
+    <title>Yunjian OS System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" data-page-node-id="nZOgwOAgExYC08ahb3I0Zq">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" data-page-node-id="k8D4JJN94yndqLWOcE60cS">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet" data-page-node-id="xgBtYW3aaV4sE6G6Kpq5az">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+  <link rel="stylesheet" href="./assets/arthur-brand.css"></head>
+  <body class="overflow-hidden select-none touch-none bg-gradient-to-br from-indigo-900 via-slate-800 to-purple-950 font-[Inter] text-white" data-page-node-id="kXdp4DPEIyfAysrq9z9oBt">
+    <div id="body-container" class="relative min-h-screen overflow-hidden bg-cover bg-center transition-colors duration-500" style="background-image:linear-gradient(rgba(12,28,24,.18),rgba(8,20,18,.42)),url('./assets/yunjian-wallpaper.jpg');" data-page-node-id="iWRBr6IcrzwtJMKOa3TBNY">
+      <div class="absolute inset-0 bg-slate-950/10" data-page-node-id="tdMJ9RKeLLcx9rEW7xjNxj"></div>
+
+      <div id="desktop" class="pointer-events-none absolute inset-0 z-10" data-page-node-id="hPNpRgA91MGp2F9XihqlGd"></div>
+
+      <header class="fixed inset-x-0 top-0 z-50 flex h-7 items-center justify-between border-b border-white/10 bg-white/10 px-3 text-xs font-medium text-white/90 backdrop-blur-xl" id="menubar" data-page-node-id="RjFeOBEM56CJRHPiFzFXtY">
+        <div class="flex h-full items-center gap-4" data-page-node-id="pofnpOdUWsWysONHLieQKY">
+          <span class="text-sm leading-none" data-page-node-id="7TPffm9p2NQB4TBRnQHxdV">云</span>
+          <span class="font-semibold tracking-tight" data-page-node-id="xSFwHTtqfcZXkN6ojBVboW">Yunjian OS</span>
+          <span class="hidden sm:inline" data-page-node-id="s2eJeNE0w2GSosKf8nqP6A">Finder</span>
+          <span class="hidden sm:inline" data-page-node-id="YF3Wr9GI4HuXzSGIu9Dkg0">File</span>
+          <span class="hidden md:inline" data-page-node-id="J540OuwE9PUBIbeXrfo7GR">Edit</span>
+          <span class="hidden md:inline" data-page-node-id="CxJGEeC0blrjb0tLlnlUy4">View</span>
+          <span class="hidden lg:inline" data-page-node-id="1VT4WF8RGlD171hGF5thsH">Go</span>
+          <span class="hidden lg:inline" data-page-node-id="8cmsjvP6iMsC337XnXMiMe">Window</span>
+          <span class="hidden lg:inline" data-page-node-id="eYH2VOjGoYRepGp3NMqKx8">Help</span>
+        </div>
+        <div class="flex items-center gap-3" data-page-node-id="t5JSggoxwuVRdDtnQSLhkT">
+          <iconify-icon icon="solar:cloud-linear" width="16" data-page-node-id="4mdXKgZNwUWuF4C3CKKKkE"></iconify-icon>
+          <iconify-icon icon="solar:wi-fi-router-minimalistic-linear" width="16" data-page-node-id="EBz11uozWhMDZcMQFpG8KF"></iconify-icon>
+          <iconify-icon icon="solar:battery-charge-linear" width="18" data-page-node-id="6yOZwB3YnGNuwOlOwTs6Zi"></iconify-icon>
+          <span data-page-node-id="kLALURc8fGWq5zYqIMymXx">Mon 9:41 AM</span>
+        </div>
+      </header>
+
+      <div id="virus-toast" class="pointer-events-none fixed left-1/2 top-12 z-[200] hidden w-72 -translate-x-1/2 rounded-2xl border border-red-300/25 bg-red-950/85 p-3 shadow-2xl backdrop-blur-xl" data-page-node-id="oDsEMYDIitEpOF0rEEAM6r">
+        <div class="flex items-center gap-3" data-page-node-id="SxDJutybTZmehAxvKSw4Ef">
+          <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-red-500/30 text-red-100" data-page-node-id="1ilFeiTA04I4WTbOpPQNnE">
+            <iconify-icon icon="solar:danger-triangle-linear" width="21" data-page-node-id="nP07NmaNkjTh9I3q0mpHb3"></iconify-icon>
+          </div>
+          <div data-page-node-id="RTgBGi8AH1d26SOGrmpeCr">
+            <p class="text-xs font-semibold" data-page-node-id="ebGuazuegLwMUaIKWXWxsd">Virus detected</p>
+            <p class="mt-0.5 text-xs text-red-100/75" data-page-node-id="QNomCEtHKqqjsKxl0uzX8z">
+              VIRUS.exe entered the playground.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <section id="settings-window" class="fixed left-1/2 top-1/2 z-[100] w-[600px] max-w-[92vw] -translate-x-1/2 -translate-y-1/2" data-page-node-id="l0UItwygQHssUsGuNoTpqG">
+        <style>
+          @keyframes glassPulse {
+            0% { box-shadow: 0 0 0 1px rgba(255,255,255,0.18), 0 18px 48px rgba(0,0,0,0.35); border-color: rgba(255,255,255,0.20); }
+            100% { box-shadow: 0 0 0 1px rgba(255,255,255,0.38), 0 18px 56px rgba(99,102,241,0.32); border-color: rgba(255,255,255,0.44); }
+          }
+        </style>
+        <div class="relative flex flex-col gap-2 rounded-2xl border bg-white/10 px-4 py-3 text-white shadow-2xl backdrop-blur-2xl" style="animation: glassPulse 2.4s infinite alternate ease-in-out;" data-page-node-id="gbxfCD6n7BOcXuzF6hBBr4">
+          <span class="absolute -top-2 left-4 rounded-full border border-white/20 bg-slate-900/85 px-2 py-0.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-white/60">Main · controls green + blue</span>
+          <button id="close-settings" aria-label="Close chat" class="absolute -right-3 -top-3 z-10 flex h-7 w-7 items-center justify-center rounded-full border border-white/20 bg-slate-800 text-white shadow-lg transition-transform hover:scale-105" data-page-node-id="JlfZUgnnnOU8yBq7DnaLcT">
+            <iconify-icon icon="solar:close-linear" width="14" data-page-node-id="FgQGDg1Afrg9E0nOJD43l5"></iconify-icon>
+          </button>
+          <textarea aria-label="Message the agent" placeholder="What do you want to know..." class="min-h-0 w-full flex-1 resize-none bg-transparent text-sm text-white caret-white placeholder-white/55 outline-none"></textarea>
+          <div class="mt-1 flex items-center justify-between gap-2" data-page-node-id="0OxVM2LafKfK12LCtQFddk">
+            <div class="flex items-center gap-2" data-page-node-id="d4fvlyE1w8L5PCtS4okZ6y">
+              <button type="button" aria-label="Attach file" class="flex h-8 w-8 items-center justify-center rounded-full border border-white/20 text-white/85 hover:bg-white/15" data-page-node-id="Hhh2xHdaYELSCiOcBEaP2P">
+                <iconify-icon icon="solar:paperclip-linear" width="18" data-page-node-id="e8TXxdik0TnINdwrgutjOz"></iconify-icon>
+              </button>
+              <button type="button" class="hidden h-8 items-center gap-1.5 rounded-full border border-white/20 px-3 text-xs font-medium text-white/85 hover:bg-white/15 sm:flex" data-page-node-id="I4nxkB7mu2XqFR96LWoezu">
+                <iconify-icon icon="solar:lightbulb-minimalistic-linear" width="16" data-page-node-id="rhZGNb0paJuoqO0N2EboGN"></iconify-icon>
+                Think Bigger
+              </button>
+              <button type="button" class="hidden h-8 items-center gap-1.5 rounded-full border border-white/20 px-3 text-xs font-medium text-white/85 hover:bg-white/15 md:flex" data-page-node-id="y8tb4J9OYVIEzdvCHaxIH5">
+                <iconify-icon icon="solar:magnifer-linear" width="16" data-page-node-id="YpqYF4pHo5nmChDNPAcreL"></iconify-icon>
+                Deep Research
+              </button>
+              <button type="button" class="flex h-8 items-center gap-1 rounded-full border border-white/20 px-3 text-xs font-medium text-white/85 hover:bg-white/15" data-page-node-id="6ehHBMrIUm7QeKib9sDRdg">
+                <iconify-icon icon="solar:add-circle-linear" width="16" data-page-node-id="A5KGwCq0zW2KBpwdH6GEgZ"></iconify-icon>
+                More
+              </button>
+            </div>
+            <button aria-label="Send message" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-blue-500 text-white shadow-md transition-transform hover:scale-105" data-page-node-id="Wm5Es4hEs3yQzCWP2ydBPT">
+              <iconify-icon icon="solar:arrow-up-linear" width="20" data-page-node-id="RsBj14LGAz7dfjf2k6FVQA"></iconify-icon>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="computer-bot" class="fixed left-6 top-16 z-40 w-[284px] rounded-2xl border border-t-2 border-t-emerald-400/70 border-white/20 bg-white/10 p-2.5 text-white shadow-2xl backdrop-blur-2xl" aria-label="Bot 01 — computer, visual preview">
+        <div class="mb-1.5 flex items-center justify-between gap-2">
+          <span class="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-emerald-300"><span class="h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_10px_rgba(52,211,153,0.85)]"></span>Bot 01 · Green</span>
+          <span class="text-[9px] uppercase tracking-wider text-white/45">Computer</span>
+        </div>
+        <textarea aria-label="Computer bot instructions" placeholder="Awaiting instructions from main chat..." class="h-10 w-full resize-none rounded-lg bg-white/5 p-2 text-xs text-white caret-white placeholder-white/45 outline-none ring-1 ring-white/10"></textarea>
+        <div class="mt-1.5 flex items-center justify-between gap-2">
+          <span class="text-[10px] text-white/45">E2B bridge not connected</span>
+          <button type="button" id="computer-bot-toggle" aria-pressed="false" title="Green bot · visual preview, no E2B connection" class="flex items-center gap-1.5 rounded-full border border-emerald-300/40 bg-emerald-400/15 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-emerald-100 transition-colors hover:bg-emerald-400/25">
+            <iconify-icon icon="solar:monitor-linear" width="14"></iconify-icon> Computer
+          </button>
+        </div>
+        <div id="computer-surface" class="mt-1.5 hidden rounded-lg border border-white/15 bg-slate-950/40 p-2">
+          <div class="mb-1.5 flex items-center gap-1"><span class="h-1.5 w-1.5 rounded-full bg-white/25"></span><span class="h-1.5 w-1.5 rounded-full bg-white/25"></span><span class="h-1.5 w-1.5 rounded-full bg-white/25"></span></div>
+          <div class="rounded border border-white/10 bg-black/30 px-2 py-1 text-[10px] text-white/50">managed browser · preview</div>
+        </div>
+      </section>
+
+      <section id="designer-bot" class="fixed right-6 top-16 z-40 w-[284px] rounded-2xl border border-t-2 border-t-blue-400/70 border-white/20 bg-white/10 p-2.5 text-white shadow-2xl backdrop-blur-2xl" aria-label="Bot 02 — designer, visual preview">
+        <div class="mb-1.5 flex items-center justify-between gap-2">
+          <span class="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-blue-300"><span class="h-2 w-2 rounded-full bg-blue-400 shadow-[0_0_10px_rgba(96,165,250,0.85)]"></span>Bot 02 · Blue</span>
+          <span class="text-[9px] uppercase tracking-wider text-white/45">Designer</span>
+        </div>
+        <textarea aria-label="Designer bot instructions" placeholder="Awaiting design brief from main chat..." class="h-10 w-full resize-none rounded-lg bg-white/5 p-2 text-xs text-white caret-white placeholder-white/45 outline-none ring-1 ring-white/10"></textarea>
+        <div class="mt-1.5 flex items-center justify-between gap-2">
+          <span class="text-[10px] text-white/45">Local canvas · Playwright ready</span>
+          <button type="button" id="designer-bot-toggle" aria-pressed="false" title="Blue bot · open local artboard" class="flex items-center gap-1.5 rounded-full border border-blue-300/40 bg-blue-400/15 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-blue-100 transition-colors hover:bg-blue-400/25">
+            <iconify-icon icon="solar:palette-linear" width="14"></iconify-icon> Design
+          </button>
+        </div>
+        <div id="designer-surface" class="mt-1.5 hidden rounded-lg border border-white/15 bg-slate-950/40 p-2">
+          <div class="mb-1.5 flex flex-wrap items-center gap-1">
+            <span class="mr-0.5 text-[9px] uppercase tracking-wider text-white/45">Blocks</span>
+            <button type="button" data-block="hero" class="rounded-full border border-white/20 bg-white/10 px-2 py-0.5 text-[10px] text-white/80 hover:bg-white/20">+ Hero</button>
+            <button type="button" data-block="card" class="rounded-full border border-white/20 bg-white/10 px-2 py-0.5 text-[10px] text-white/80 hover:bg-white/20">+ Card</button>
+            <button type="button" data-block="pill" class="rounded-full border border-white/20 bg-white/10 px-2 py-0.5 text-[10px] text-white/80 hover:bg-white/20">+ Pill</button>
+          </div>
+          <div id="designer-canvas" class="h-24 overflow-auto rounded border border-white/10 bg-black/30 p-2 text-[10px] text-white/70">Empty canvas — add blocks.</div>
+          <div class="mt-1.5 flex items-center justify-between gap-2">
+            <span id="designer-status" class="text-[10px] text-white/45">Local blocks</span>
+            <button type="button" id="designer-render" class="rounded-full bg-blue-500 px-2.5 py-1 text-[10px] font-semibold text-white hover:bg-blue-400">Render → browser</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="bot-builder" class="fixed left-1/2 top-1/2 z-[120] hidden w-[540px] max-w-[94vw] -translate-x-1/2 -translate-y-1/2 rounded-2xl border border-white/20 bg-slate-950/85 p-4 text-white shadow-2xl backdrop-blur-2xl" aria-label="Bot Builder">
+        <div class="mb-3 flex items-start justify-between">
+          <div><h2 class="text-sm font-semibold tracking-wide">Bot Builder</h2><p class="text-[10px] text-white/45">Create bots and arrange their flow</p></div>
+          <button type="button" id="close-bot-builder" class="flex h-6 w-6 items-center justify-center rounded-full border border-white/20 bg-white/10 text-[11px] hover:bg-white/20">✕</button>
+        </div>
+        <div class="grid gap-2 sm:grid-cols-2">
+          <label class="block"><span class="mb-1 block text-[10px] uppercase tracking-wider text-white/50">Name</span><input id="bot-name" type="text" placeholder="Research bot" class="w-full rounded-lg border border-white/15 bg-white/5 px-2 py-1.5 text-xs text-white placeholder-white/35 outline-none focus:border-white/40"></label>
+          <label class="block"><span class="mb-1 block text-[10px] uppercase tracking-wider text-white/50">Role</span><input id="bot-role" type="text" placeholder="Researcher" class="w-full rounded-lg border border-white/15 bg-white/5 px-2 py-1.5 text-xs text-white placeholder-white/35 outline-none focus:border-white/40"></label>
+        </div>
+        <label class="mt-2 block"><span class="mb-1 block text-[10px] uppercase tracking-wider text-white/50">Internal prompt</span><textarea id="bot-prompt" rows="3" placeholder="Describe what this bot does step by step..." class="w-full resize-none rounded-lg border border-white/15 bg-white/5 px-2 py-1.5 text-xs text-white placeholder-white/35 outline-none focus:border-white/40"></textarea></label>
+        <div class="mt-2 flex items-center justify-between gap-2">
+          <label class="flex items-center gap-2 text-[10px] text-white/50"><input id="bot-color" type="color" value="#60a5fa" class="h-7 w-9 cursor-pointer rounded border border-white/20 bg-transparent"> Color</label>
+          <button type="button" id="create-bot" class="rounded-full bg-blue-500 px-3 py-1.5 text-[11px] font-semibold text-white hover:bg-blue-400">Create bot</button>
+        </div>
+        <p id="bot-status" class="mt-2 text-[10px] text-white/50"></p>
+        <div class="mt-3 border-t border-white/10 pt-2">
+          <div class="mb-1.5 flex items-center justify-between"><span class="text-[10px] uppercase tracking-wider text-white/50">Bots</span><span id="bot-count" class="text-[10px] text-white/35">0</span></div>
+          <div id="bot-list" class="max-h-32 space-y-1 overflow-auto text-[11px]"></div>
+        </div>
+        <div class="mt-3 border-t border-white/10 pt-2">
+          <div class="mb-1.5 text-[10px] uppercase tracking-wider text-white/50">Flow</div>
+          <div class="flex gap-1">
+            <input id="flow-step" type="text" placeholder="Next step or bot name" class="min-w-0 flex-1 rounded-lg border border-white/15 bg-white/5 px-2 py-1.5 text-[11px] text-white placeholder-white/35 outline-none focus:border-white/40">
+            <button type="button" id="add-flow-step" class="rounded-full border border-white/20 bg-white/10 px-2 py-1 text-[11px] hover:bg-white/20">Add</button>
+            <button type="button" id="save-flow" class="rounded-full bg-blue-500 px-2 py-1 text-[11px] font-semibold hover:bg-blue-400">Save</button>
+          </div>
+          <ol id="flow-list" class="mt-1.5 max-h-24 space-y-1 overflow-auto text-[11px] text-white/70"></ol>
+        </div>
+      </section>
+
+      <section id="build-preview" class="fixed right-6 top-1/2 z-[110] hidden w-[430px] max-w-[92vw] -translate-y-1/2 rounded-2xl border border-white/20 bg-slate-950/85 p-3 text-white shadow-2xl backdrop-blur-2xl" aria-label="Build preview">
+        <div class="mb-2 flex items-center justify-between">
+          <span class="text-[10px] font-semibold uppercase tracking-[0.18em] text-white/65">Build preview · Playwright</span>
+          <button type="button" id="close-build-preview" class="flex h-6 w-6 items-center justify-center rounded-full border border-white/20 bg-white/10 text-[11px] hover:bg-white/20">✕</button>
+        </div>
+        <iframe id="build-frame" title="Rendered build" class="h-64 w-full rounded-lg border border-white/10 bg-white"></iframe>
+        <p id="element-info" class="mt-2 text-[10px] text-white/55">Click any element in the preview to edit it.</p>
+        <div class="mt-1.5 flex gap-1"><input id="element-text" type="text" placeholder="New text" class="min-w-0 flex-1 rounded-lg border border-white/15 bg-white/5 px-2 py-1 text-[11px] text-white placeholder-white/35 outline-none"><button type="button" id="apply-text" class="rounded-full border border-white/20 bg-white/10 px-2 py-1 text-[11px] hover:bg-white/20">Text</button></div>
+        <div class="mt-1.5 flex gap-1"><input id="element-class" type="text" placeholder="CSS classes" class="min-w-0 flex-1 rounded-lg border border-white/15 bg-white/5 px-2 py-1 text-[11px] text-white placeholder-white/35 outline-none"><button type="button" id="apply-class" class="rounded-full border border-white/20 bg-white/10 px-2 py-1 text-[11px] hover:bg-white/20">Class</button></div>
+        <div class="mt-2 flex items-center justify-between">
+          <button type="button" id="save-build" class="rounded-full bg-blue-500 px-3 py-1.5 text-[11px] font-semibold hover:bg-blue-400">Save build</button>
+          <a id="open-build" href="#" target="_blank" class="text-[11px] text-blue-300 hover:underline">Open ↗</a>
+        </div>
+      </section>
+
+      <nav id="dock" class="fixed bottom-3 left-1/2 z-50 flex h-16 -translate-x-1/2 items-end gap-2 rounded-3xl border border-white/20 bg-white/15 px-3 pb-2 pt-2 shadow-2xl shadow-slate-950/40 backdrop-blur-2xl" data-page-node-id="rem8dZhpwtaPwwhq2DJUNs">
+        <button title="Finder" class="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-sky-300 to-blue-600 text-white shadow-lg transition-transform hover:-translate-y-2" data-page-node-id="PSyCMdzXk6TzzuuMa63lJt">
+          <iconify-icon icon="solar:monitor-smartphone-linear" width="26" data-page-node-id="dfaSYeQagDCNoaWbM7hSct"></iconify-icon>
+        </button>
+        <button title="Mail" class="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-blue-400 to-blue-700 text-white shadow-lg transition-transform hover:-translate-y-2" data-page-node-id="d7UQHP5BGTOuVAK7womHTl">
+          <iconify-icon icon="solar:letter-linear" width="25" data-page-node-id="LgtVex2SzxzR6KNFCPUHic"></iconify-icon>
+        </button>
+        <button title="Calendar" class="flex h-11 w-11 flex-col items-center justify-center rounded-xl bg-white text-slate-800 shadow-lg transition-transform hover:-translate-y-2" data-page-node-id="Rjbt5VuIUS19ECiezGf1p5">
+          <span class="text-xs font-semibold text-red-500" data-page-node-id="hOCvEoHOBEp81PGoDbDzFr">MON</span>
+          <span class="text-base font-semibold leading-4" data-page-node-id="ZsyV91xW6PP1yV80ln5jCe">9</span>
+        </button>
+        <span class="mx-0.5 h-9 w-px bg-white/20" data-page-node-id="UnYjt2ovo2undOusni3fOs"></span>
+        <button type="button" aria-disabled="true" title="WorkBuddy — visual only, agent bridge not connected" data-agent="workbuddy" class="flex h-11 w-11 cursor-default items-center justify-center rounded-xl border border-white/20 bg-white/10 shadow-lg transition-transform hover:-translate-y-2">
+          <img src="./assets/workbuddy.svg" alt="WorkBuddy" class="h-8 w-8 rounded-lg" />
+        </button>
+        <button type="button" id="open-bot-builder" title="Bot Builder" class="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-violet-500 to-fuchsia-700 text-white shadow-lg transition-transform hover:-translate-y-2">
+          <iconify-icon icon="solar:wand-stars-linear" width="25"></iconify-icon>
+        </button>
+        <button type="button" aria-disabled="true" title="Claude Code — visual only, agent bridge not connected" data-agent="claude-code" class="flex h-11 w-11 cursor-default items-center justify-center rounded-xl border border-white/20 bg-white/10 shadow-lg transition-transform hover:-translate-y-2">
+          <img src="./assets/claude.svg" alt="Claude Code" class="h-6 w-6" />
+        </button>
+        <button type="button" aria-disabled="true" title="OpenCode — visual only, agent bridge not connected" data-agent="opencode" class="flex h-11 w-11 cursor-default items-center justify-center rounded-xl border border-white/20 bg-white/10 shadow-lg transition-transform hover:-translate-y-2">
+          <img src="./assets/opencode.svg" alt="OpenCode" class="h-6 w-6" />
+        </button>
+        <span class="mx-0.5 h-9 w-px bg-white/20"></span>
+        <button id="spawn-file" title="Spawn file" class="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-sky-300 to-blue-600 text-white shadow-lg transition-transform hover:-translate-y-2" data-page-node-id="1ew1obK8Jto7OX6MpdbGLV">
+          <iconify-icon icon="solar:add-circle-linear" width="27" data-page-node-id="rWkRXyuzYAi2COhKUTYBek"></iconify-icon>
+        </button>
+        <button id="spawn-bomb" title="Spawn bomb" class="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-zinc-600 to-zinc-900 text-white shadow-lg transition-transform hover:-translate-y-2" data-page-node-id="v3KdDxwpUmr1uCIEAgbow4">
+          <iconify-icon icon="solar:bomb-linear" width="25" data-page-node-id="jCYlN7lDn4XD25sSOdbj8J"></iconify-icon>
+        </button>
+        <button id="spawn-water" title="Spawn water" class="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-cyan-300 to-cyan-600 text-white shadow-lg transition-transform hover:-translate-y-2" data-page-node-id="lzbYeJ6PpbqDMU7AwctRBV">
+          <iconify-icon icon="solar:waterdrops-linear" width="25" data-page-node-id="XbRWazSPavxCgfL31vWrll"></iconify-icon>
+        </button>
+        <span class="mx-0.5 h-9 w-px bg-white/20" data-page-node-id="jswgUbxfdV3GI2ilEMVMfn"></span>
+        <button id="open-settings" title="Settings" class="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-slate-500 to-slate-800 text-white shadow-lg transition-transform hover:-translate-y-2" data-page-node-id="TrCI2cSWS9HhIPclRQwojt">
+          <iconify-icon icon="solar:settings-linear" width="25" data-page-node-id="45nD5w4GPYi44YFV20U6qg"></iconify-icon>
+        </button>
+        <button id="clear-all" title="Trash" class="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-slate-200 to-slate-400 text-slate-700 shadow-lg transition-transform hover:-translate-y-2" data-page-node-id="DXk0EsIaYCxvuxvzp55rEY">
+          <iconify-icon icon="solar:trash-bin-trash-linear" width="25" data-page-node-id="syrXqBMqC9BIiEjrG29HYj"></iconify-icon>
+        </button>
+      </nav>
+    </div>
+
+    <script>
+      const desktop = document.getElementById("desktop");
+      const bodies = [];
+      const gravity = 0.4;
+      const friction = 0.98;
+      const groundFriction = 0.92;
+      const bounce = 0.65;
+      const menuHeight = 28;
+      const dockHeight = 88;
+      let draggedBody = null;
+      let toastTimer;
+
+      function randomVelocity() {
+        return { vx: (Math.random() - 0.5) * 15, vy: (Math.random() - 0.5) * 5 };
+      }
+
+      function createBody(type, x = innerWidth / 2, y = 120) {
+        const el = document.createElement("div");
+        const velocity = randomVelocity();
+        let radius = 34;
+        let mass = 2;
+
+        el.className = "pointer-events-auto absolute z-20 flex cursor-grab touch-none items-center justify-center select-none active:cursor-grabbing";
+
+        if (type === "file" || type === "virus") {
+          radius = 35;
+          mass = 2.5;
+          const virus = type === "virus";
+          el.className += " h-[4.5rem] w-[4.5rem] flex-col rounded-xl border shadow-xl " +
+            (virus ? "animate-pulse border-red-300/40 bg-red-500/85 shadow-red-950/50" : "border-white/35 bg-sky-400/85 shadow-blue-950/40");
+          el.innerHTML = `<iconify-icon icon="${virus ? "solar:bug-linear" : "solar:folder-with-files-linear"}" width="29"></iconify-icon><span class="mt-0.5 max-w-[4rem] truncate text-xs font-semibold">${virus ? "VIRUS.exe" : "File_" + Math.floor(Math.random() * 9999)}</span>`;
+        } else if (type === "bomb") {
+          radius = 27;
+          mass = 5;
+          el.className += " h-14 w-14 rounded-full border border-zinc-300/30 bg-zinc-800 shadow-xl shadow-black/60";
+          el.innerHTML = `<iconify-icon icon="solar:bomb-linear" width="31" class="text-zinc-100"></iconify-icon>`;
+        } else {
+          radius = 7;
+          mass = 0.25;
+          el.className += " h-3.5 w-3.5 rounded-full border border-cyan-100/70 bg-cyan-300 shadow-lg shadow-cyan-300/70";
+        }
+
+        const body = { el, type, x, y, vx: velocity.vx, vy: velocity.vy, radius, mass, dragging: false };
+        bodies.push(body);
+        desktop.appendChild(el);
+        renderBody(body);
+
+        if (type === "bomb") setTimeout(() => explode(body), 2000);
+        if (type === "virus") showToast();
+        attachDrag(body);
+        return body;
+      }
+
+      function renderBody(body) {
+        body.el.style.transform = `translate3d(${body.x - body.radius}px, ${body.y - body.radius}px, 0)`;
+      }
+
+      function removeBody(body) {
+        const index = bodies.indexOf(body);
+        if (index > -1) bodies.splice(index, 1);
+        body.el.remove();
+      }
+
+      function showToast() {
+        const toast = document.getElementById("virus-toast");
+        toast.classList.remove("hidden");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.add("hidden"), 3200);
+      }
+
+      function explode(bomb) {
+        if (!bodies.includes(bomb)) return;
+        const fx = document.createElement("div");
+        fx.className = "pointer-events-none absolute z-[200] h-28 w-28 rounded-full border-2 border-orange-200 bg-orange-400/25";
+        fx.style.left = `${bomb.x - 56}px`;
+        fx.style.top = `${bomb.y - 56}px`;
+        fx.style.transition = "transform .55s ease-out, opacity .55s ease-out";
+        desktop.appendChild(fx);
+        requestAnimationFrame(() => {
+          fx.style.transform = "scale(2.5)";
+          fx.style.opacity = "0";
+        });
+        setTimeout(() => fx.remove(), 600);
+
+        bodies.slice().forEach(body => {
+          if (body === bomb) return;
+          const dx = body.x - bomb.x;
+          const dy = body.y - bomb.y;
+          const distance = Math.hypot(dx, dy) || 1;
+          if (distance < 600) {
+            const forceMultiplier = 1500;
+            const power = (1 - distance / 600) * forceMultiplier;
+            body.vx += (dx / distance) * power / body.mass;
+            body.vy += (dy / distance) * power / body.mass;
+          }
+        });
+        removeBody(bomb);
+      }
+
+      function attachDrag(body) {
+        body.el.addEventListener("pointerdown", event => {
+          event.preventDefault();
+          body.el.setPointerCapture(event.pointerId);
+          draggedBody = body;
+          body.dragging = true;
+          body.vx = 0;
+          body.vy = 0;
+        });
+        body.el.addEventListener("pointermove", event => {
+          if (draggedBody !== body) return;
+          body.x = event.clientX;
+          body.y = event.clientY;
+          renderBody(body);
+        });
+        body.el.addEventListener("pointerup", event => {
+          if (draggedBody !== body) return;
+          body.dragging = false;
+          draggedBody = null;
+        });
+      }
+
+      function resolveCollision(b1, b2) {
+        const dx = b2.x - b1.x;
+        const dy = b2.y - b1.y;
+        const distance = Math.hypot(dx, dy) || 0.001;
+        const minDistance = b1.radius + b2.radius;
+
+        if (distance >= minDistance) return;
+
+        const nx = dx / distance;
+        const ny = dy / distance;
+        const overlap = minDistance - distance + 2.05;
+        const totalMass = b1.mass + b2.mass;
+
+        if (!b1.dragging) {
+          b1.x -= nx * overlap * (b2.mass / totalMass);
+          b1.y -= ny * overlap * (b2.mass / totalMass);
+        }
+        if (!b2.dragging) {
+          b2.x += nx * overlap * (b1.mass / totalMass);
+          b2.y += ny * overlap * (b1.mass / totalMass);
+        }
+
+        const rvx = b2.vx - b1.vx;
+        const rvy = b2.vy - b1.vy;
+        const velocityAlongNormal = rvx * nx + rvy * ny;
+        if (velocityAlongNormal > 0) return;
+
+        const impulse = -(1 + bounce) * velocityAlongNormal / ((1 / b1.mass) + (1 / b2.mass));
+        const ix = impulse * nx;
+        const iy = impulse * ny;
+
+        if (!b1.dragging) {
+          b1.vx -= ix / b1.mass;
+          b1.vy -= iy / b1.mass;
+        }
+        if (!b2.dragging) {
+          b2.vx += ix / b2.mass;
+          b2.vy += iy / b2.mass;
+        }
+      }
+
+      function physicsLoop() {
+        const floor = innerHeight - dockHeight;
+        const left = 0;
+        const right = innerWidth;
+        const top = menuHeight;
+
+        for (const body of bodies) {
+          if (!body.dragging) {
+            body.vy += gravity;
+            body.vx *= friction;
+            body.vy *= friction;
+            body.x += body.vx;
+            body.y += body.vy;
+
+            if (body.x - body.radius < left) {
+              body.x = left + body.radius;
+              body.vx *= -bounce;
+            }
+            if (body.x + body.radius > right) {
+              body.x = right - body.radius;
+              body.vx *= -bounce;
+            }
+            if (body.y - body.radius < top) {
+              body.y = top + body.radius;
+              body.vy *= -bounce;
+            }
+            if (body.y + body.radius > floor) {
+              body.y = floor - body.radius;
+              body.vy *= -bounce;
+              body.vx *= groundFriction;
+            }
+          }
+        }
+
+        for (let i = 0; i < bodies.length; i++) {
+          for (let j = i + 1; j < bodies.length; j++) resolveCollision(bodies[i], bodies[j]);
+        }
+
+        bodies.forEach(renderBody);
+        requestAnimationFrame(physicsLoop);
+      }
+
+      document.getElementById("spawn-file").addEventListener("click", () => {
+        createBody(Math.random() < 0.2 ? "virus" : "file", innerWidth / 2, 100);
+      });
+
+      document.getElementById("spawn-bomb").addEventListener("click", () => createBody("bomb", innerWidth / 2, 90));
+
+      document.getElementById("spawn-water").addEventListener("click", () => {
+        for (let i = 0; i < 40; i++) {
+          setTimeout(() => {
+            const drop = createBody("water", innerWidth / 2 + (Math.random() - .5) * 55, 95);
+            drop.vx = (Math.random() - 0.5) * 20;
+            drop.vy = -Math.random() * 12;
+          }, i * 20);
+        }
+      });
+
+      document.getElementById("clear-all").addEventListener("click", () => bodies.slice().forEach(removeBody));
+      document.getElementById("computer-bot-toggle").addEventListener("click", event => {
+        const open = document.getElementById("computer-surface").classList.toggle("hidden") === false;
+        event.currentTarget.setAttribute("aria-pressed", String(open));
+      });
+      document.getElementById("designer-bot-toggle").addEventListener("click", event => {
+        const open = document.getElementById("designer-surface").classList.toggle("hidden") === false;
+        event.currentTarget.setAttribute("aria-pressed", String(open));
+      });
+      document.getElementById("open-settings").addEventListener("click", () => document.getElementById("settings-window").classList.remove("hidden"));
+      document.getElementById("close-settings").addEventListener("click", () => document.getElementById("settings-window").classList.add("hidden"));
+
+      document.querySelectorAll("[data-cleanup]").forEach(button => {
+        button.addEventListener("click", () => {
+          const kind = button.dataset.cleanup;
+          bodies.slice().filter(body => kind === "file" ? (body.type === "file" || body.type === "virus") : body.type === kind).forEach(removeBody);
+        });
+      });
+
+      const wallpapers = {
+        default: "bg-gradient-to-br from-indigo-900 via-slate-800 to-purple-950",
+        purple: "bg-gradient-to-br from-fuchsia-900 via-purple-800 to-blue-900",
+        sunset: "bg-gradient-to-br from-orange-600 via-red-700 to-rose-900",
+        sea: "bg-gradient-to-br from-emerald-900 via-teal-800 to-cyan-900",
+        dark: "bg-gradient-to-br from-slate-900 via-zinc-900 to-neutral-950"
+      };
+
+      document.querySelectorAll("[data-wallpaper]").forEach(button => {
+        button.addEventListener("click", () => {
+          const container = document.getElementById("body-container");
+          container.className = `relative min-h-screen overflow-hidden bg-cover bg-center transition-colors duration-500 ${wallpapers[button.dataset.wallpaper]}`;
+          container.style.backgroundImage = button.dataset.wallpaper === "default"
+            ? "linear-gradient(rgba(8,10,34,.2),rgba(9,6,25,.42)),url('https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/026cbcee-8a2a-44a8-96c5-26fa35165d9f_1600w.webp')"
+            : "";
+        });
+      });
+
+      physicsLoop();
+    </script>
+  
+<script defer src="./os-ui.js"></script><script defer src="./assets/arthur-brand.js"></script></body></html>
