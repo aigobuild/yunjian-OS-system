@@ -1,6 +1,18 @@
 # Yunjian OS System
 
+> ⭐ **Like this project? [Star the repo](https://github.com/aigobuild/yunjian-OS-system) to show your support!** ⭐
+
+[![GitHub stars](https://img.shields.io/github/stars/aigobuild/yunjian-OS-system?style=social)](https://github.com/aigobuild/yunjian-OS-system/stargazers)
+
 A browser-based desktop environment — wallpaper, menubar, dock, and a physics playground — plus a local Node server that renders AI-designed pages with headless Chrome.
+
+### 🔗 Live Demo
+
+Try the desktop shell right away: **https://aigobuild.github.io/yunjian-OS-system/**
+
+> The live site is the static desktop shell (menubar, dock, physics playground). The Bot Builder / render features need the local Node server below.
+
+![Yunjian OS desktop screenshot](./screenshot.png)
 
 Built as a static front end (`index.html` + `os-ui.js`) with a small HTTP server (`os-server/server.js`) providing the bot registry, flow persistence, and the Playwright render pipeline.
 
@@ -88,6 +100,12 @@ All routes are JSON. Mutating routes are `POST` / `DELETE`.
 **Several dock icons are placeholders.** WorkBuddy, Claude Code, and OpenCode are marked `aria-disabled` with an "agent bridge not connected" tooltip — they render but do nothing. The Computer / Bot 01 panel is likewise a visual preview with no E2B connection behind it.
 
 **No test suite.** Verification so far is manual, through the browser and the `/api/status` endpoint.
+
+## Support the Project
+
+If Yunjian OS is useful or you like what you see, give the repo a ⭐ — it helps others find the project.
+
+[![GitHub stars](https://img.shields.io/github/stars/aigobuild/yunjian-OS-system?style=for-the-badge)](https://github.com/aigobuild/yunjian-OS-system/stargazers)
 
 ## License
 
